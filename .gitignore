@@ -11,3 +11,6 @@ node_modules
 
 # Hugo
 public/
+
+# Knowledge-base checkout (pulled in by CI)
+/knowledge-base/
