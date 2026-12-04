@@ -9,6 +9,10 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # Rebuild nightly (03:17 SGT) to pick up new Knowledge-base content
+  schedule:
+    - cron: "17 19 * * *"
+
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
@@ -31,17 +35,24 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: 0.132.2
+      HUGO_VERSION: 0.152.2
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           fetch-depth: 0 # fetch all history for .GitInfo and .Lastmod
           submodules: recursive
+      - name: Checkout Knowledge-base (private, read-only deploy key)
+        uses: actions/checkout@v4
+        with:
+          repository: multirotorsociety/Knowledge-base
+          ssh-key: ${{ secrets.KB_DEPLOY_KEY }}
+          path: knowledge-base
+          fetch-depth: 0
       - name: Setup Go
         uses: actions/setup-go@v5
         with:
-          go-version: "1.21"
+          go-version: "1.23"
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v4

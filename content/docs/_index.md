@@ -9,6 +9,14 @@ Just like a __base station__, the documentation here is intended to help members
 
 You can navigate to a specific topic by clicking the cards below or by using the navigation bar on the left.
 
+## Knowledge Base
+
+Problems members have hit, how they were fixed, and step-by-step guides.
+
+{{< cards >}}
+{{< card link="knowledge-base" title="Knowledge Base" icon="book-open" >}}
+{{< /cards >}}
+
 ## For Beginners
 
 An introductory guide to multi rotors for newcomers can be found here.

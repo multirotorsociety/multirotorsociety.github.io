@@ -5,6 +5,19 @@ enableInlineShortcodes: true
 module:
   imports:
     - path: github.com/imfing/hextra
+  mounts:
+    - source: content
+      target: content
+    # MRS Knowledge Base (private repo), checked out into ./knowledge-base by the
+    # Pages workflow. It is the single source of truth for docs; edit it there.
+    # Anything listed in excludeFiles is kept internal and never published.
+    - source: knowledge-base
+      target: content/docs/knowledge-base
+      excludeFiles:
+        - README.md
+        - INDEX.md
+        - AGENTS.md
+        - assets/vendor/**
 
 markup:
   # allow raw html
