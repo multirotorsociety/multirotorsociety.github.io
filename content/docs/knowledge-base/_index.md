@@ -14,5 +14,4 @@ This section is generated from the club's Knowledge-base repository. To add or f
 {{< card link="software" title="Software" icon="code" subtitle="Firmware, ROS2, companion computers, code" >}}
 {{< card link="setup" title="Setup" icon="adjustments" subtitle="Installation, calibration, configuration, tooling" >}}
 {{< card link="guides" title="Guides" icon="book-open" subtitle="Step-by-step tutorials and longer how-tos" >}}
-{{< card link="club" title="Club" icon="user-group" subtitle="Competitions, logistics, procedures" >}}
 {{< /cards >}}

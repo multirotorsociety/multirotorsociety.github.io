@@ -18,6 +18,7 @@ module:
         - INDEX.md
         - AGENTS.md
         - assets/vendor/**
+        - club/**          # internal: contacts, logistics
 
 markup:
   # allow raw html
